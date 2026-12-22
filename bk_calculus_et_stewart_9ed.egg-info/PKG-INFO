@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: bk-calculus-et-stewart-9ed
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.13
+Description-Content-Type: text/markdown
+Requires-Dist: astropy>=7.2.0
+Requires-Dist: ipykernel>=7.2.0
+Requires-Dist: matplotlib>=3.11.2
+Requires-Dist: setuptools<70.0.0
+Requires-Dist: sympy>=1.14.0
+Requires-Dist: vpython>=7.6.5

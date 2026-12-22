@@ -1,0 +1,14 @@
+[project]
+name = "bk-calculus-et-stewart-9ed"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "astropy>=7.2.0",
+    "ipykernel>=7.2.0",
+    "matplotlib>=3.11.2",
+    "setuptools<70.0.0",
+    "sympy>=1.14.0",
+    "vpython>=7.6.5",
+]

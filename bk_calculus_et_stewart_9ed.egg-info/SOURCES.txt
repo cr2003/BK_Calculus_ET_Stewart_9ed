@@ -1,0 +1,8 @@
+README.md
+main.py
+pyproject.toml
+bk_calculus_et_stewart_9ed.egg-info/PKG-INFO
+bk_calculus_et_stewart_9ed.egg-info/SOURCES.txt
+bk_calculus_et_stewart_9ed.egg-info/dependency_links.txt
+bk_calculus_et_stewart_9ed.egg-info/requires.txt
+bk_calculus_et_stewart_9ed.egg-info/top_level.txt
